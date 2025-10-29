@@ -27,7 +27,7 @@ export default function Home() {
         <div className="absolute inset-0 bg-black/50" />
         <div className="relative z-10 p-4 max-w-4xl mx-auto">
           <h1 className="text-4xl md:text-6xl font-headline font-bold drop-shadow-lg mb-4">
-            Kindred Canvas
+            Kids 4 Change
           </h1>
           <p className="text-lg md:text-2xl mb-8 drop-shadow-md">
             Nurturing creativity and community in every child.
@@ -48,7 +48,7 @@ export default function Home() {
                 Our Mission
               </h2>
               <p className="text-lg text-muted-foreground mb-6">
-                At Kindred Canvas, we believe that every child deserves a space to express themselves freely and creatively. Our mission is to provide a safe, inclusive, and inspiring environment where children can explore their artistic talents, build self-confidence, and form lasting friendships.
+                At Kids 4 Change, we believe that every child deserves a space to express themselves freely and creatively. Our mission is to provide a safe, inclusive, and inspiring environment where children can explore their artistic talents, build self-confidence, and form lasting friendships.
               </p>
               <p className="text-lg text-muted-foreground">
                 Through art, we aim to empower the next generation, fostering a sense of community and shared purpose.
@@ -92,7 +92,7 @@ export default function Home() {
                 Our Story
               </h2>
               <p className="text-lg text-muted-foreground mb-6">
-                Founded in 2015 by a group of passionate artists and educators, Kindred Canvas started as a small weekend workshop in a local community center. Witnessing the profound impact of art on children's development, we expanded our programs to reach more communities.
+                Founded in 2015 by a group of passionate artists and educators, Kids 4 Change started as a small weekend workshop in a local community center. Witnessing the profound impact of art on children's development, we expanded our programs to reach more communities.
               </p>
               <p className="text-lg text-muted-foreground">
                 Today, we are a thriving non-profit organization, proud to have touched the lives of thousands of children through our workshops, mentorship programs, and public art projects.

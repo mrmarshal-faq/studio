@@ -3,7 +3,7 @@ import type { Metadata } from 'next';
 import { Mail, MapPin, Phone } from 'lucide-react';
 
 export const metadata: Metadata = {
-  title: 'Contact - Kindred Canvas',
+  title: 'Contact - Kids 4 Change',
   description: 'Get in touch with us. We would love to hear from you!',
 };
 
@@ -35,7 +35,7 @@ export default function ContactPage() {
                 </div>
                 <div>
                   <h3 className="text-xl font-semibold">Email Us</h3>
-                  <p className="text-muted-foreground">hello@kindredcanvas.org</p>
+                  <p className="text-muted-foreground">hello@kids4change.org</p>
                 </div>
               </div>
               <div className="flex items-start gap-4">

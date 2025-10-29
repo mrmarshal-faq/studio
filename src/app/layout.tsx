@@ -5,7 +5,7 @@ import { Footer } from '@/components/layout/footer';
 import { Toaster } from "@/components/ui/toaster"
 
 export const metadata: Metadata = {
-  title: 'Kindred Canvas',
+  title: 'Kids 4 Change',
   description: 'Nurturing creativity and community in every child.',
 };
 

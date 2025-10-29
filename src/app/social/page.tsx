@@ -6,7 +6,7 @@ import { PlaceHolderImages } from "@/lib/placeholder-images";
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Social - Kindred Canvas',
+  title: 'Social - Kids 4 Change',
   description: 'Connect with us on social media and see our latest projects and stories.',
 };
 

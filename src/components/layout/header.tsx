@@ -38,7 +38,7 @@ export function Header() {
       <div className="container flex h-14 items-center">
         <Link href="/" className="mr-6 flex items-center space-x-2">
           <Logo className="h-6 w-6 text-primary" />
-          <span className="font-bold font-headline">Kindred Canvas</span>
+          <span className="font-bold font-headline">Kids 4 Change</span>
         </Link>
         <nav className="hidden flex-1 items-center space-x-6 text-sm font-medium md:flex">
           {navItems.map((item) => (
@@ -57,7 +57,7 @@ export function Header() {
               <div className="p-6">
                 <Link href="/" className="flex items-center space-x-2 mb-8">
                   <Logo className="h-6 w-6 text-primary" />
-                  <span className="font-bold font-headline">Kindred Canvas</span>
+                  <span className="font-bold font-headline">Kids 4 Change</span>
                 </Link>
                 <nav className="flex flex-col space-y-4">
                   {navItems.map((item) => (

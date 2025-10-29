@@ -9,10 +9,10 @@ export function Footer() {
         <div className="flex flex-col md:flex-row items-center justify-between">
           <div className="flex items-center space-x-2 mb-4 md:mb-0">
             <Logo className="h-6 w-6 text-primary" />
-            <span className="font-bold font-headline">Kindred Canvas</span>
+            <span className="font-bold font-headline">Kids 4 Change</span>
           </div>
           <p className="text-sm text-muted-foreground mb-4 md:mb-0">
-            © {new Date().getFullYear()} Kindred Canvas. All rights reserved.
+            © {new Date().getFullYear()} Kids 4 Change. All rights reserved.
           </p>
           <div className="flex space-x-4">
             <Link href="#" aria-label="Facebook">
