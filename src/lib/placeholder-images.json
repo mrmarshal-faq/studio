@@ -1,3 +1,58 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "Children happily painting together on a large canvas.",
+      "imageUrl": "https://images.unsplash.com/photo-1607211851821-8be3cd6146f0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGlsZHJlbiUyMHBhaW50aW5nfGVufDB8fHx8MTc2MTcyMjc5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "children painting"
+    },
+    {
+      "id": "mission",
+      "description": "Close-up of a child's hands covered in colorful paint.",
+      "imageUrl": "https://images.unsplash.com/photo-1600697411611-4248e95355f7?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxjb2xvcmZ1bCUyMGhhbmRzfGVufDB8fHx8MTc2MTcyMjc5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "colorful hands"
+    },
+    {
+      "id": "story",
+      "description": "A group of diverse children and adults smiling and holding up their artwork.",
+      "imageUrl": "https://images.unsplash.com/photo-1568716937377-2339f61ec0a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw3fHxjb21tdW5pdHklMjBhcnR8ZW58MHx8fHwxNzYxNzIyNzk4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "community art"
+    },
+    {
+      "id": "social1",
+      "description": "A vibrant abstract painting created by a child.",
+      "imageUrl": "https://images.unsplash.com/photo-1622542796254-5b9c46ab0d2f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8YWJzdHJhY3QlMjBwYWludGluZ3xlbnwwfHx8fDE3NjE2MTQxNzR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "abstract painting"
+    },
+    {
+      "id": "social2",
+      "description": "Children working on a collaborative mural on an outdoor wall.",
+      "imageUrl": "https://images.unsplash.com/photo-1751666526233-021000a7ea55?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtdXJhbCUyMHByb2plY3R8ZW58MHx8fHwxNzYxNzIyNzk5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mural project"
+    },
+    {
+      "id": "social3",
+      "description": "A volunteer helping a young child with a clay sculpture.",
+      "imageUrl": "https://images.unsplash.com/photo-1508269151431-a34449ca161d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxwb3R0ZXJ5JTIwY2xhc3N8ZW58MHx8fHwxNzYxNjgxNTAyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "pottery class"
+    },
+    {
+      "id": "social4",
+      "description": "A gallery wall displaying various artworks from the children's program.",
+      "imageUrl": "https://images.unsplash.com/photo-1518998053901-5348d3961a04?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxhcnQlMjBnYWxsZXJ5fGVufDB8fHx8MTc2MTY3OTM0MXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art gallery"
+    },
+    {
+      "id": "social5",
+      "description": "A smiling child proudly showing off their finished drawing.",
+      "imageUrl": "https://images.unsplash.com/photo-1626608104149-a3d2042a92e1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxwcm91ZCUyMGNoaWxkfGVufDB8fHx8MTc2MTcyMjc5OHww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "proud child"
+    },
+    {
+      "id": "social6",
+      "description": "Art supplies like brushes, paints, and pencils neatly arranged.",
+      "imageUrl": "https://images.unsplash.com/photo-1501349800519-48093d60bde0?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxhcnQlMjBzdXBwbGllc3xlbnwwfHx8fDE3NjE3MTQxNzl8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "art supplies"
+    }
+  ]
 }
